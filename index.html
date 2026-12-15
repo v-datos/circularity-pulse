@@ -1,0 +1,1282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Circularity Pulse · Weekly Circular Economy, Waste &amp; EPR Intelligence</title>
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <meta name="description" content="Weekly briefing on circular economy policy, EPR, municipal waste operations, waste analytics, and applied AI across North, Central, and South America.">
+  <style>
+    @font-face {
+  font-family: 'Space Grotesk';
+  src: url('assets/fonts/SpaceGrotesk-VF.ttf') format('truetype');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('assets/fonts/PlusJakartaSans-VF.ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('assets/fonts/PlusJakartaSans-Italic-VF.ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('assets/fonts/JetBrainsMono-VF.ttf') format('truetype');
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('assets/fonts/JetBrainsMono-Italic-VF.ttf') format('truetype');
+  font-weight: 100 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+  --paper: #F0EEE9;
+  --surface: #F8F7F3;
+  --surface-alt: #E4ECEC;
+  --ink: #112427;
+  --muted: #455D62;
+  --accent: #0E5A63;
+  --accent-dark: #094148;
+  --accent-splash: #85CED1;
+  --accent-soft: #DFEEEE;
+  --terracotta: #AC422D;
+  --terracotta-soft: #F9EAE5;
+  --amber: #8D510E;
+  --amber-soft: #FBF1DD;
+  --amber-border: #D49E52;
+  --blue: #19547B;
+  --blue-soft: #E2EEF5;
+  --error: #B42318;
+  --error-soft: #FCECEB;
+  --line: #D2D5CE;
+
+  --font-brand: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-heading: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  accent-color: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0B1619;
+    --surface: #122226;
+    --surface-alt: #192F34;
+    --ink: #EAF4F5;
+    --muted: #96B4B8;
+    --accent: #85CED1;
+    --accent-dark: #5EB3B7;
+    --accent-splash: #85CED1;
+    --accent-soft: #14353A;
+    --terracotta: #F28B76;
+    --terracotta-soft: #341F1B;
+    --amber: #F0AE4A;
+    --amber-soft: #2E2212;
+    --amber-border: #9E6820;
+    --blue: #67B7E8;
+    --blue-soft: #13293A;
+    --error: #FCA5A5;
+    --error-soft: #3B181A;
+    --line: #243D42;
+  }
+  .btn--primary {
+    background: #85CED1;
+    border-color: #85CED1;
+    color: #0B1619;
+  }
+  .btn--primary:hover {
+    background: #A4DEE0;
+    border-color: #A4DEE0;
+    color: #0B1619;
+  }
+  .story-kicker {
+    color: var(--accent);
+  }
+  .chip--hollow {
+    color: var(--ink);
+    border-color: var(--accent);
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16.5px;
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 40px 32px 72px;
+}
+
+/* Masthead */
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding-bottom: 18px;
+  border-bottom: 3px solid var(--accent-splash);
+  margin-bottom: 28px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--accent);
+}
+.brand-name {
+  font-family: var(--font-brand);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.brand-sub {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 500;
+  margin-top: 2px;
+}
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+}
+.lang-switch:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-heading);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: var(--amber-soft);
+  color: var(--amber);
+  border: 1px solid var(--amber-border);
+}
+.status-pill--ok {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Hero */
+.hero h1 {
+  font-family: var(--font-heading);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 10px;
+}
+.hero h2 {
+  font-family: var(--font-heading);
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin: 0 0 18px;
+  text-wrap: balance;
+}
+.hero-meta {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.55;
+  padding: 12px 16px;
+  background: var(--surface-alt);
+  border-left: 4px solid var(--accent-splash);
+  border-radius: 0 6px 6px 0;
+  margin: 0 0 20px;
+}
+.hero-lead p {
+  font-size: 17.5px;
+  line-height: 1.65;
+  margin: 0 0 18px;
+}
+
+/* At a glance cards */
+.vistazo {
+  margin: 28px 0 34px;
+}
+.vistazo-titulo {
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+.vistazo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.vistazo-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent-splash);
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 14px;
+  line-height: 1.52;
+}
+.vistazo-card:nth-child(2n) { border-top-color: var(--terracotta); }
+.vistazo-card:nth-child(3n) { border-top-color: var(--blue); }
+.vistazo-tag {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.vistazo-card:nth-child(2n) .vistazo-tag { color: var(--terracotta); }
+.vistazo-card:nth-child(3n) .vistazo-tag { color: var(--blue); }
+
+/* Quick Table of Contents */
+.toc {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin: 28px 0 36px;
+}
+.toc-title {
+  font-family: var(--font-heading);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+.toc-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 18px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 14px;
+}
+.toc-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0;
+}
+.toc-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.toc-list a {
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 600;
+}
+.toc-list a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+.toc-area {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* Circular Story Chips (Circularity Pulse signature) */
+.chip {
+  --c: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: var(--c);
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  flex-shrink: 0;
+  border: 2px solid var(--c);
+}
+a.chip:hover {
+  filter: brightness(0.9);
+  color: #FFFFFF;
+}
+.chip--hollow {
+  background: var(--surface);
+  color: var(--c);
+}
+a.chip--hollow:hover {
+  background: var(--c);
+  color: #FFFFFF;
+}
+.chip--sm {
+  width: 22px;
+  height: 22px;
+  font-size: 11px;
+}
+
+/* Stories */
+.story {
+  padding: 30px 0 12px;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 20px;
+}
+.story-head {
+  margin-bottom: 14px;
+}
+.story-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--area-color, var(--accent));
+  margin-bottom: 6px;
+}
+.story h2 {
+  font-family: var(--font-heading);
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.24;
+  letter-spacing: -0.015em;
+  margin: 0 0 10px;
+  text-wrap: balance;
+}
+.story-meta {
+  font-size: 13.5px;
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+.badge {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--surface-alt);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  letter-spacing: 0.04em;
+}
+.badge--new {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.badge--updated {
+  background: var(--terracotta-soft);
+  color: var(--terracotta);
+  border-color: var(--terracotta);
+}
+.badge--ongoing {
+  background: var(--blue-soft);
+  color: var(--blue);
+  border-color: var(--blue);
+}
+.badge--priority {
+  background: var(--surface);
+  color: var(--muted);
+}
+
+/* Metrics */
+.cifras {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0 0 18px;
+}
+.cifra {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--area-color, var(--accent));
+  border-radius: 8px;
+  padding: 8px 13px;
+}
+.cifra-valor {
+  font-family: var(--font-mono);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+.cifra-etiqueta {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+.story p {
+  margin: 0 0 16px;
+}
+.story ul, .story ol {
+  margin: 0 0 16px;
+  padding-left: 22px;
+}
+
+/* Callouts */
+.callout {
+  margin: 16px 0;
+  padding: 13px 16px;
+  border-radius: 0 8px 8px 0;
+  border-left: 4px solid var(--accent);
+  background: var(--accent-soft);
+}
+.callout p { margin: 0; }
+.callout--limite {
+  border-left-color: var(--amber);
+  background: var(--amber-soft);
+}
+.callout--accion {
+  border-left-color: var(--accent);
+  background: var(--accent-soft);
+}
+.callout--vigilar {
+  border-left-color: var(--blue);
+  background: var(--blue-soft);
+}
+
+.story-sources {
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
+  font-size: 13.5px;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+}
+.story-sources-label {
+  font-family: var(--font-heading);
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+.story-sources a {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+/* Responsive Upcoming Dates Table (Modern Web Guidance pattern) */
+.upcoming-section {
+  margin-top: 34px;
+  padding-top: 24px;
+  border-top: 2px solid var(--line);
+}
+.upcoming-section h3 {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.upcoming-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13.5px;
+}
+.upcoming-table caption {
+  text-align: left;
+  padding: 10px 14px;
+  font-size: 12.5px;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  background: var(--surface-alt);
+}
+.upcoming-table thead th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  background: var(--surface-alt);
+  font-family: var(--font-heading);
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-align: left;
+  padding: 10px 14px;
+  border-bottom: 2px solid var(--accent);
+}
+.upcoming-table tbody th,
+.upcoming-table tbody td {
+  padding: 10px 14px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+.upcoming-table tbody th {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.upcoming-table tbody tr:last-child th,
+.upcoming-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+@container (width < 560px) {
+  .upcoming-table,
+  .upcoming-table thead,
+  .upcoming-table tbody,
+  .upcoming-table tr,
+  .upcoming-table th,
+  .upcoming-table td {
+    display: block;
+  }
+  .upcoming-table thead {
+    display: none;
+  }
+  .upcoming-table tbody tr {
+    margin: 10px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--paper);
+  }
+  .upcoming-table tbody th {
+    background: var(--surface-alt);
+    border-bottom: 1px solid var(--line);
+    border-radius: 8px 8px 0 0;
+  }
+  .upcoming-table tbody td {
+    padding: 7px 12px;
+  }
+  .upcoming-table tbody td::before {
+    content: attr(data-label) ": ";
+    font-weight: 700;
+    color: var(--muted);
+  }
+}
+
+/* Closing & Sources */
+.cierre {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 2px solid var(--ink);
+}
+.cierre h3 {
+  font-family: var(--font-heading);
+  font-size: 21px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+.cierre p { margin: 0 0 16px; }
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+a:hover { color: var(--ink); }
+a:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.cite {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  margin-left: 2px;
+  white-space: nowrap;
+  text-decoration: none;
+  vertical-align: super;
+  color: var(--accent);
+}
+.cite::before { content: '['; }
+.cite::after { content: ']'; }
+
+details.fuentes-bloque {
+  margin-top: 28px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  font-size: 14.5px;
+}
+summary {
+  font-family: var(--font-heading);
+  cursor: pointer;
+  min-height: 44px;
+  font-weight: 700;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+}
+.sources {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+.sources li {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 12px;
+}
+.sources li:target {
+  background: var(--accent-soft);
+  outline: 2px solid var(--accent);
+}
+.sources a {
+  font-weight: 600;
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+}
+.source-meta {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+footer.colofon {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Buttons & Subscription Box */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 11px 20px;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  border-radius: 8px;
+  text-decoration: none;
+  border: 1.5px solid var(--accent);
+  cursor: pointer;
+  appearance: none;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.btn--primary {
+  background: #0E5A63;
+  border-color: #0E5A63;
+  color: #FFFFFF;
+}
+.btn--primary:hover {
+  background: #094148;
+  border-color: #094148;
+  color: #FFFFFF;
+}
+.btn--secondary {
+  background: var(--surface);
+  color: var(--accent);
+}
+.btn--secondary:hover {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+.btn--ghost {
+  background: transparent;
+  border-color: var(--muted);
+  color: var(--ink);
+}
+.btn--ghost:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.btn[disabled] {
+  opacity: 0.65;
+  cursor: progress;
+}
+
+.subscribe-box {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--terracotta);
+  border-radius: 10px;
+  padding: 22px 24px;
+  margin-top: 32px;
+}
+.subscribe-box h2 {
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+.subscribe-lead {
+  margin: 0 0 14px;
+  font-size: 14.5px;
+  color: var(--muted);
+}
+.subscribe-form { display: grid; gap: 10px; }
+.subscribe-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+}
+.subscribe-field {
+  flex: 1 1 260px;
+  display: grid;
+  gap: 4px;
+}
+.subscribe-label {
+  font-family: var(--font-heading);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.subscribe-hint {
+  font-size: 13px;
+  color: var(--muted);
+}
+.subscribe-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  font: inherit;
+  font-size: max(1rem, 1em);
+  line-height: 1.4;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1.5px solid var(--muted);
+  border-radius: 7px;
+}
+.subscribe-input:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+.subscribe-box :is(input, button, a):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.subscribe-input:is(:user-invalid, .user-invalid-fallback) {
+  border-color: var(--error);
+  background: var(--error-soft);
+}
+.subscribe-input:user-valid {
+  border-color: var(--accent);
+}
+.subscribe-error {
+  display: none;
+  margin-top: 2px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: var(--error-soft);
+  color: var(--error);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+.subscribe-error.is-visible { display: block; }
+.subscribe-status {
+  min-height: 1.4em;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.subscribe-status.is-error { color: var(--error); }
+.subscribe-note {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.subscribe-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+@media (pointer: coarse) {
+  .subscribe-input, .subscribe-box .btn { min-height: 52px; }
+}
+
+@media (max-width: 680px) {
+  main { padding: 18px max(15px, env(safe-area-inset-right)) 40px max(15px, env(safe-area-inset-left)); }
+  body { font-size: 16px; line-height: 1.62; overflow-x: clip; }
+  .masthead { gap: 10px 14px; padding-bottom: 14px; margin-bottom: 20px; }
+  .brand { gap: 10px; }
+  .brand-name { font-size: 16.5px; }
+  .brand-sub { font-size: 11px; }
+  .lang-switch { min-height: 40px; padding: 6px 14px; }
+  .hero h2 { font-size: clamp(1.5rem, 6.2vw, 1.85rem); line-height: 1.18; }
+  .hero-lead p { font-size: 16px; line-height: 1.6; }
+  .vistazo-grid, .toc-list, .def-grid { grid-template-columns: 1fr; }
+  .toc { padding: 14px; margin: 22px 0 28px; }
+  .story { padding: 24px 0 10px; }
+  .story h2 { font-size: 20.5px; line-height: 1.24; }
+  .story-kicker { gap: 6px; font-size: 11px; }
+  .cifras { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .cifra { width: 100%; }
+  .callout { padding: 12px 14px; font-size: 14.5px; }
+  .sources li { flex-direction: column; align-items: flex-start; gap: 3px; padding: 10px 4px; }
+  footer.colofon { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .cite {
+    padding: 4px 3px;
+    margin: -4px 1px;
+    font-size: 11.5px;
+  }
+}
+
+/* Reader Guide definition cards */
+.def-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 14px 0 20px;
+}
+.def-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 13.5px;
+}
+.def-card h3 {
+  font-family: var(--font-heading);
+  margin: 0 0 8px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+.def-card dl { margin: 0; }
+.def-card dt { font-family: var(--font-heading); font-weight: 700; margin-top: 8px; }
+.def-card dt:first-child { margin-top: 0; }
+.def-card dd { margin: 2px 0 0; color: var(--muted); }
+
+/* Print & A4 PDF styling */
+@page {
+  size: A4;
+  margin: 13mm 14mm 14mm 14mm;
+  background: #F0EEE9;
+}
+
+@media print {
+  :root {
+    color-scheme: light !important;
+    --paper: #F0EEE9 !important;
+    --surface: #F8F7F3 !important;
+    --surface-alt: #E4ECEC !important;
+    --ink: #112427 !important;
+    --muted: #455D62 !important;
+    --accent: #0E5A63 !important;
+    --accent-splash: #85CED1 !important;
+    --accent-soft: #DFEEEE !important;
+    --terracotta: #AC422D !important;
+    --terracotta-soft: #F9EAE5 !important;
+    --amber: #8D510E !important;
+    --amber-soft: #FBF1DD !important;
+    --amber-border: #D49E52 !important;
+    --blue: #19547B !important;
+    --blue-soft: #E2EEF5 !important;
+    --line: #D2D5CE !important;
+  }
+  html, body {
+    background: #F0EEE9 !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  body {
+    font-size: 9.5pt;
+    line-height: 1.44;
+  }
+  main {
+    max-width: none;
+    padding: 0;
+  }
+  .masthead {
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+  }
+  .lang-switch, .subscribe-box { display: none !important; }
+  .hero h1 { margin-bottom: 4px; font-size: 9pt; }
+  .hero h2 { font-size: 19pt; margin-bottom: 10px; }
+  .hero-meta { padding: 8px 12px; margin-bottom: 10px; font-size: 9pt; }
+  .hero-lead p { font-size: 10pt; line-height: 1.45; margin-bottom: 10px; }
+  .vistazo { margin: 12px 0 14px; }
+  .vistazo-titulo { margin-bottom: 6px; font-size: 8.5pt; }
+  .vistazo-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .vistazo-card { padding: 8px 10px; font-size: 8.8pt; line-height: 1.36; }
+  .story { padding: 13px 0 8px; }
+  .story h2 { font-size: 13pt; break-after: avoid; margin-bottom: 5px; }
+  .story-head { margin-bottom: 7px; break-inside: avoid; break-after: avoid; }
+  .story-kicker { break-after: avoid; font-size: 8.5pt; }
+  .story-meta { font-size: 8.8pt; margin-bottom: 6px; }
+  .story-sources { margin-top: 7px; padding-top: 5px; font-size: 8.3pt; gap: 3px 12px; break-before: avoid; }
+  h3, h4 { break-after: avoid; }
+  p { orphans: 3; widows: 3; margin-bottom: 9px; }
+  .callout { margin: 9px 0; padding: 8px 11px; }
+  .cifras { margin-bottom: 9px; gap: 7px; }
+  .cifra { padding: 5px 9px; }
+  .cifra-valor { font-size: 12pt; }
+  .upcoming-section { margin-top: 16px; padding-top: 12px; }
+  .upcoming-table { font-size: 8.2pt; }
+  .upcoming-table th, .upcoming-table td { padding: 5px 8px; }
+  .upcoming-table tbody tr { break-inside: avoid; }
+  .sources li { padding: 3px 4px; font-size: 8.2pt; gap: 2px 8px; break-inside: avoid; page-break-inside: avoid; }
+  .sources a { min-height: 0; }
+  .source-meta { font-size: 7.5pt; }
+  footer.colofon { margin-top: 12px; padding-top: 8px; font-size: 8pt; }
+  .callout, .def-card, .vistazo-card, .cifras, .cifra { break-inside: avoid; }
+  details.fuentes-bloque { display: block; }
+  details.fuentes-bloque > * { display: block; }
+  details.fuentes-bloque > summary { display: none; }
+  .cite { font-size: 8pt; }
+  .print-page { border-bottom: 0; padding: 0; }
+}
+
+    .hero-portada {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--accent-splash);
+      border-radius: 12px;
+      padding: 28px 28px 24px;
+      margin: 8px 0 32px;
+    }
+    .hero-portada h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(1.7rem, 1.2rem + 2vw, 2.45rem);
+      font-weight: 700;
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin: 8px 0 12px;
+      text-wrap: balance;
+    }
+    .hero-portada-kicker {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 10px;
+      font-family: var(--font-heading);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin: 34px 0 14px;
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 8px;
+    }
+    .section-head h2 {
+      font-family: var(--font-heading);
+      font-size: clamp(1.2rem, 1rem + 0.8vw, 1.5rem);
+      font-weight: 700;
+      margin: 0;
+    }
+    .section-head span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .editions-list {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+    }
+    article.edition-card {
+      container-type: inline-size;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 20px 22px;
+      display: grid;
+      gap: 10px;
+    }
+    article.edition-card header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    article.edition-card h3 {
+      font-family: var(--font-heading);
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.25;
+      margin: 4px 0 0;
+      width: 100%;
+    }
+    article.edition-card h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    article.edition-card h3 a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    article.edition-card p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+    article.edition-card footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 16px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--line);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+    }
+    article.edition-card footer a { font-weight: 600; }
+    footer.colofon--portada {
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 6px;
+    }
+    @media (max-width: 680px) {
+      .hero-portada { padding: 18px 15px 18px; margin: 4px 0 24px; }
+      .cta-row { display: grid; grid-template-columns: 1fr; gap: 10px; }
+      .cta-row .btn { width: 100%; justify-content: center; }
+      article.edition-card { padding: 16px; }
+      article.edition-card footer a { padding: 4px 0; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header class="masthead">
+    <div class="brand">
+      <svg class="logo" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M20 5 A15 15 0 0 1 34.1 15" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/><path d="M33.2 27.2 A15 15 0 0 1 13.4 33.5" fill="none" stroke="#AC422D" stroke-width="2.8" stroke-linecap="round"/><path d="M7.1 27.8 A15 15 0 0 1 12.2 7.2" fill="none" stroke="#85CED1" stroke-width="2.8" stroke-linecap="round"/><path d="M4 20 H12 L15.5 11.5 L19.6 28.5 L23.5 16.2 L26.5 20 H36" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div>
+        <div class="brand-name">Circularity Pulse · Weekly Briefing</div>
+        <div class="brand-sub">EPR, municipal operations, waste analytics, and applied AI across the Americas</div>
+      </div>
+    </div>
+    
+    <a class="lang-switch" href="es.html" hreflang="es">Versión en español (ES)</a>
+    
+  </header>
+
+  
+  <section class="hero-portada" aria-labelledby="featured-h">
+    <div class="hero-portada-kicker">
+      <span>Latest edition · Circularity Pulse · Pilot 01</span>
+      <span>· December 7–13, 2026</span>
+      
+      <span class="status-pill status-pill--ok">Published</span>
+      
+    </div>
+    <h1 id="featured-h">Packaging EPR enters real-world stress tests across the Americas while MRF analytics expose hidden blind spots</h1>
+
+    
+    <div class="hero-lead" style="margin-bottom:14px">
+      <p>Design commitments and aggregate metrics are outpacing physical sorting and municipal execution: closing that gap requires separating modeled exposure from audited tonnage, and committee milestones from operating capacity.</p>
+    </div>
+    
+
+    
+    <div class="vistazo" style="margin:16px 0">
+      <div class="vistazo-titulo">At a glance (8 stories in this issue)</div>
+      <ul class="vistazo-grid">
+        
+        <li class="vistazo-card">
+          <span class="vistazo-tag">EPR &amp; Policy</span>
+          <div>CalRecycle released public comments on California's SB 54 plan under its 75-day review clock, while Toronto modeled CAD 2.3M–9.1M in annual overflow disposal exposure under proposed Ontario rules.<a class="em-link" href="https://calrecycle.ca.gov/packaging/packaging-epr/" target="_blank" rel="noopener noreferrer" title="[1] CalRecycle · SB 54 Plastic Pollution Prevention and Packaging Producer Responsibility Act" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#0E5A63;text-decoration:none;vertical-align:super;">[1]</a><a class="em-link" href="https://www.toronto.ca/legdocs/mmis/2027/cc/bgrd/backgroundfile-291492.pdf" target="_blank" rel="noopener noreferrer" title="[2] City of Toronto · Staff Report: Potential Impacts from Proposed Amendments to the RRCEA and Blue Box Regulation" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#0E5A63;text-decoration:none;vertical-align:super;">[2]</a><a class="em-link" href="https://ero.ontario.ca/notice/026-1058" target="_blank" rel="noopener noreferrer" title="[3] Environmental Registry of Ontario · Notice 026-1058 (Proposed Blue Box &amp; RRCEA Amendments)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#0E5A63;text-decoration:none;vertical-align:super;">[3]</a></div>
+        </li>
+        
+        <li class="vistazo-card">
+          <span class="vistazo-tag">Americas</span>
+          <div>Chile's Plastics Pact cut problematic plastics by 77% even as national recycling stalled at 21%, and a Brazilian Senate committee backed a permanent 4% corporate tax-deduction cap for recycling.<a class="em-link" href="https://www.diariosustentable.com/2026/12/de-3-069-a-679-toneladas-como-las-empresas-del-pacto-chileno-de-los-plasticos-redujeron-sus-plasticos-problematicos/" target="_blank" rel="noopener noreferrer" title="[4] Diario Sustentable · Pacto Chileno de los Plásticos 2019–2025 Cycle Balance &amp; 2030 Roadmap" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#0E5A63;text-decoration:none;vertical-align:super;">[4]</a><a class="em-link" href="https://eldesconcierto.cl/hoja-ruta/plasticos-problematicos-caen-77-empresas-del-pacto-mientras-trabas-la-ley-rep-frenan-el-reciclaje-chile-n5464850" target="_blank" rel="noopener noreferrer" title="[5] El Desconcierto · Pacto Chileno de los Plásticos &amp; Ley REP Implementation Bottlenecks" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#0E5A63;text-decoration:none;vertical-align:super;">[5]</a><a class="em-link" href="https://www25.senado.leg.br/web/atividade/materias/-/materia/175223/pdf" target="_blank" rel="noopener noreferrer" title="[7] Senado Federal (Brasil) · Legislative Dossier PDF for PL 1361/2025" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#0E5A63;text-decoration:none;vertical-align:super;">[7]</a><a class="em-link" href="https://legis.senado.leg.br/sdleg-getter/documento?dm=10281634&amp;disposition=inline" target="_blank" rel="noopener noreferrer" title="[8] Senado Federal (Brasil) · Official Bill Text (Avulso PL 1361/2025 amending Law 14.260/2021)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#0E5A63;text-decoration:none;vertical-align:super;">[8]</a></div>
+        </li>
+        
+        <li class="vistazo-card">
+          <span class="vistazo-tag">Ops &amp; Tech</span>
+          <div>Québec's deposit operator paused its Sorel-Tracy glass plant project while Montréal barred new combustible intake at AIM; vendor MRF cameras flagged rigid plastics at 24.1% of residue.<a class="em-link" href="https://consignaction.ca/actualites/consignaction-met-sur-pause-son-projet-dusine-de-conditionnement-du-verre-%C3%A0-sorel-tracy/" target="_blank" rel="noopener noreferrer" title="[9] Consignaction (AQRCB) · Pause of Sorel-Tracy Glass-Conditioning Plant Project" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#0E5A63;text-decoration:none;vertical-align:super;">[9]</a><a class="em-link" href="https://presse.refmedia.ca/la-ville-de-montreal-obtient-une-ordonnance-de-la-cour-superieure-contre-aim/" target="_blank" rel="noopener noreferrer" title="[10] Ville de Montréal (via Référence Média) · Superior Court Order Restricting AIM Montréal-Est Operations" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#0E5A63;text-decoration:none;vertical-align:super;">[10]</a><a class="em-link" href="https://www.circularonline.co.uk/news/mrfs-lost-a-smaller-share-of-recyclables-to-residue-in-2026-greyparrot-finds/" target="_blank" rel="noopener noreferrer" title="[11] Circular Online · Greyparrot 2026 Recycling Trend Report Coverage" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#0E5A63;text-decoration:none;vertical-align:super;">[11]</a></div>
+        </li>
+        
+        <li class="vistazo-card">
+          <span class="vistazo-tag">Analytics &amp; AI</span>
+          <div>Peer-reviewed benchmarks show national waste models scoring R² = 0.966 can fail small towns (R² = −1.19), and conveyor clutter cuts HDPE vision recall by 0.369.<a class="em-link" href="https://link.springer.com/article/10.1007/s43615-026-01193-7" target="_blank" rel="noopener noreferrer" title="[12] Circular Economy and Sustainability · Fejes et al., Municipal Solid Waste Generation Characteristics (3,155 Settlements)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#0E5A63;text-decoration:none;vertical-align:super;">[12]</a><a class="em-link" href="https://www.nature.com/articles/s41598-026-80591-1" target="_blank" rel="noopener noreferrer" title="[13] Scientific Reports · Miski &amp; Bafail, Benchmarking Lightweight YOLO Detectors on an Operational Sorting Line" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#0E5A63;text-decoration:none;vertical-align:super;">[13]</a></div>
+        </li>
+        
+      </ul>
+    </div>
+    
+
+    <div class="cta-row">
+      <a class="btn btn--primary" href="editions/pilot-01-2026-12-14/output/circularity_pulse_pilot01_en_web.html">Read web edition →</a>
+      <a class="btn btn--secondary" href="editions/pilot-01-2026-12-14/output/circularity_pulse_pilot01_en_brief.pdf">Download PDF (8 pages)</a>
+      
+      <a class="btn btn--ghost" href="editions/pilot-01-2026-12-14/output/circularity_pulse_pilot01_es_web.html">ES · Web edition</a>
+      
+      <a class="btn btn--ghost" href="docs/circularity_pulse_reader_guide.html">Reader guide</a>
+      <a class="btn btn--ghost" href="#subscribe">Subscribe by email</a>
+    </div>
+  </section>
+  
+
+  <section aria-labelledby="archive-h">
+    <div class="section-head">
+      <h2 id="archive-h">Edition archive</h2>
+      <span>1 editions available</span>
+    </div>
+
+    <div class="editions-list">
+      
+      <article class="edition-card">
+        <header>
+          <span class="story-kicker" style="margin:0">Circularity Pulse · Pilot 01 · December 7–13, 2026 · 8 stories</span>
+          
+          <span class="status-pill status-pill--ok">Published</span>
+          
+          <h3><a href="editions/pilot-01-2026-12-14/output/circularity_pulse_pilot01_en_web.html">Packaging EPR enters real-world stress tests across the Americas while MRF analytics expose hidden blind spots</a></h3>
+        </header>
+        <p>California SB 54 · CalRecycle posts comments on CAA plan · Toronto models CAD 2.3M–9.1M Blue Box overflow exposure · Chile Plastics Pact cuts problematic plastics 77%, national recycling lags at 21% · Brazil Senate panel advances permanent 4% recycling tax incentive · Québec: Consignaction pauses glass plant; Montréal restricts AIM intake · Vendor MRF camera dataset tracks 89B objects, flags rigid plastics · Settlement-level waste forecasts fail small towns despite R² = 0.966 · Temporal-split YOLO benchmark exposes HDPE clutter drop on real belt</p>
+        <footer>
+          <a href="editions/pilot-01-2026-12-14/output/circularity_pulse_pilot01_en_web.html">Web edition</a>
+          <a href="editions/pilot-01-2026-12-14/output/circularity_pulse_pilot01_en_brief.pdf">PDF brief (8 pages)</a>
+          
+          <a href="editions/pilot-01-2026-12-14/output/circularity_pulse_pilot01_es_web.html">ES · Web edition</a>
+          
+        </footer>
+      </article>
+      
+    </div>
+  </section>
+
+  <section class="subscribe-box" id="subscribe">
+  <h2 id="subscribe-heading">Email subscription in preparation</h2>
+
+  
+  <p class="subscribe-lead">We are finalizing the public subscription form for weekly email delivery without attachments.</p>
+  
+
+  <p class="subscribe-note">
+    Automated outbound mailbox: replies to this message are not monitored.
+  </p>
+
+  
+</section>
+
+  <footer class="colofon colofon--portada">
+    <span>EPR &amp; Policy · Municipal Ops &amp; Markets · Analytics &amp; Measurement · Applied AI · Americas</span>
+    <span>Circularity Pulse</span>
+  </footer>
+</main>
+</body>
+</html>
