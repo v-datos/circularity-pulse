@@ -2,6 +2,7 @@
   "version": 1,
   "site_url": "https://v-datos.github.io/circularity-pulse",
   "editions": [
+    "edition-01-2026-12-21",
     "pilot-01-2026-12-14"
   ],
   "files": [
@@ -22,6 +23,12 @@
     "docs/circularity_pulse_guia_lectura.pdf",
     "docs/circularity_pulse_reader_guide.html",
     "docs/circularity_pulse_reader_guide.pdf",
+    "editions/edition-01-2026-12-21/output/circularity_pulse_edition01_en_brief.pdf",
+    "editions/edition-01-2026-12-21/output/circularity_pulse_edition01_en_email.html",
+    "editions/edition-01-2026-12-21/output/circularity_pulse_edition01_en_web.html",
+    "editions/edition-01-2026-12-21/output/circularity_pulse_edition01_es_brief.pdf",
+    "editions/edition-01-2026-12-21/output/circularity_pulse_edition01_es_email.html",
+    "editions/edition-01-2026-12-21/output/circularity_pulse_edition01_es_web.html",
     "editions/pilot-01-2026-12-14/output/circularity_pulse_pilot01_en_brief.pdf",
     "editions/pilot-01-2026-12-14/output/circularity_pulse_pilot01_en_email.html",
     "editions/pilot-01-2026-12-14/output/circularity_pulse_pilot01_en_web.html",
